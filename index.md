@@ -30,7 +30,11 @@ Remark: = indicates equal contribution.
 
 # 2027
 
-[C54] Ruiyang Chen, Hangcheng Dong, **Zhuoran Song***, Rui Ma, Yuliang Chen, Shuyun Gui, Bangqi Fu, Xiaoyao Liang, Haibing Guan. FlexSpGEMM: Adaptive Tiling and Hybrid Execution for SpGEMM on Modern GPUs. Accepted by ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP 2027, CCF-A)
+[C56] Ruiyang Chen, Hangcheng Dong, **Zhuoran Song***, Rui Ma, Yuliang Chen, Shuyun Gui, Bangqi Fu, Xiaoyao Liang, Haibing Guan. FlexSpGEMM: Adaptive Tiling and Hybrid Execution for SpGEMM on Modern GPUs. Accepted by ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP 2027, CCF-A)
+
+[C55] Yudong Mu, Minnan Pei, Zhihua Fan, Zirui Ma, Gang Li, **Zhuoran Song**, Yu Huang, Dongrui Fan, Xiaochun Ye, Wenming Li. HARP: A Hierarchical Attention and Representation Sparsity Accelerator for Diffusion Transformers. Accepted by IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027, CCF-A)
+
+[C54] Haomin Li, Fangxin Liu, Bowen Zhu, Jingtao Chen, Zongwu Wang, Chenyang Guan, **Zhuoran Song**, Yu Feng, Liqiang Lu, Li Jiang, Haibing Guan. REACT: Exploring Ockham's Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components. Accepted by IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027, CCF-A)
 
 # 2026
 
