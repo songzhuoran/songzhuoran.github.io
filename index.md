@@ -38,6 +38,8 @@ Remark: = indicates equal contribution.
 
 # 2026
 
+[J16] Zhican Wang, Chen Zhang, Haroon Waris, Yutong Fu, **Zhuoran Song**, Guanghui He. Prime-VAR: Predictive Region-Adaptive and Inter-Scale Mirroring Engine for VAR Generation. Accepted by IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD 2026, CCF-A)
+
 [C53] Chunyu Qi, **Zhuoran Song***, Jian Weng, Haozhe Jiang, Xueyuan Liu, Naifeng Jing, Guanghui He, Xiaoyao Liang, Haibing Guan. SpecVLA: Enabling Efficient Robotic Manipulation via Speculative VLA Inference and Verification. Accepted by IEEE/ACM International Symposium on Microarchitecture (MICRO 2026, CCF-A)
 
 [J15] **Zhuoran Song**, Hangcheng Dong, Xueyuan Liu, Zhihui Fu, Jun Wang, Zhaoxiang Wang, Jian Weng, Xiaoyao Liang, Haibing Guan. PQuant: Point Cloud Neural Network Acceleration via a Versatile Quantization Framework. Accepted by ACM Transactions on Architecture and Code Optimization (TACO 2026, CCF-A).
